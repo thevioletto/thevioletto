@@ -11,7 +11,7 @@ Jr. Full-Stack Developer @ RankBook
 <table>
   <tr>
     <td>Languages</td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,java,py,kotlin" alt="Languages" /></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,kotlin,java,py" alt="Languages" /></td>
   </tr>
   <tr>
     <td>Frontend</td>
