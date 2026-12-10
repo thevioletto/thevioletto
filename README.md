@@ -65,12 +65,12 @@ Jr. Full-Stack Developer @ RankBook
 ## GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats-ashen-one-20.vercel.app/api?username=thevioletto&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&hide=commits&custom_title=GitHub%20Stats&text_bold=false" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats-ashen-one-20.vercel.app/api/top-langs?username=thevioletto&layout=compact&hide_border=true&theme=github_dark&exclude_repo=obsidian,github-readme-streak-stats,github-readme-stats,audit-desk,ui-path,food-delivery-app,bhaavchitra,dsa,web-programming,parallel-computing,machine-learning,obe-dbms-project,java,c-programming,computer-graphics-and-visualization,swaad-sanchalan,internship-report,project-report" alt="Top Languages" />
+  <img height="160" src="https://theviolettostats.vercel.app/api?username=thevioletto&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&hide=commits&custom_title=GitHub%20Stats&text_bold=false" alt="GitHub Stats" />
+  <img height="160" src="https://theviolettostats.vercel.app/api/top-langs?username=thevioletto&layout=compact&hide_border=true&theme=github_dark&exclude_repo=obsidian,github-readme-streak-stats,github-readme-stats,audit-desk,ui-path,food-delivery-app,bhaavchitra,dsa,web-programming,parallel-computing,machine-learning,obe-dbms-project,java,c-programming,computer-graphics-and-visualization,swaad-sanchalan,internship-report,project-report" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats-lime-psi.vercel.app?user=thevioletto&theme=github-dark-blue&hide_border=true&timezone=IST&mode=weekly&card_width=770" alt="GitHub Streak" />
+  <img src="https://theviolettostreakstats.vercel.app?user=thevioletto&theme=github-dark-blue&hide_border=true&timezone=IST&mode=weekly&card_width=770" alt="GitHub Streak" />
 </p>
 
 ## Contact
