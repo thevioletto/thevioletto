@@ -50,6 +50,10 @@ Jr. Full-Stack Developer @ RankBook
     <td><a href="https://linkedin.com/in/manjumadhav-va"><b>Syncova</b></a></td>
     <td>AI-assisted project management with PostgreSQL RLS, candidate scoring, and workload balancing.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/thevioletto/calreca"><b>Calreca</b></a></td>
+    <td>Simple offline calculator for areca nut harvest weighing and yearly totals.</td>
+  </tr>
 </table>
 
 [More projects →](https://manjumadhav.vercel.app)
