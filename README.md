@@ -47,7 +47,7 @@ Jr. Full-Stack Developer @ RankBook
     <td>Real-time collaborative editor using BlockNote, Yjs, Firestore, AWS S3, and GROQ AI.</td>
   </tr>
   <tr>
-    <td><a href="https://linkedin.com/in/manjumadhav-va"><b>Syncova</b></a></td>
+    <td><a href="https://syncova.vercel.app/"><b>Syncova</b></a></td>
     <td>AI-assisted project management with PostgreSQL RLS, candidate scoring, and workload balancing.</td>
   </tr>
   <tr>
@@ -56,7 +56,7 @@ Jr. Full-Stack Developer @ RankBook
   </tr>
 </table>
 
-[More projects →](https://manjumadhav.vercel.app)
+[More projects →](https://manjumadhav.vercel.app/projects)
 
 ## Experience
 
@@ -82,5 +82,5 @@ Jr. Full-Stack Developer @ RankBook
 [Email](mailto:manjumadhav.va@gmail.com) · [Portfolio](https://manjumadhav.vercel.app) · [LinkedIn](https://linkedin.com/in/manjumadhav-va) · [Resume](https://github.com/thevioletto/thevioletto/blob/main/resources/Resume.pdf)
 
 <p align="center">
-  <img src="https://u8views.com/api/v1/github/profiles/128056505/views/day-week-month-total-count.svg" alt="Profile views" />
+  <img src="https://u8views.com/api/v1/github/profiles/128056505/views/day-week-month-total-count.svg?font=Mona%20Sans" alt="Profile views" />
 </p>
