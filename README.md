@@ -48,7 +48,7 @@ Jr. Full-Stack Developer @ RankBook
   </tr>
   <tr>
     <td><a href="https://syncova.vercel.app/"><b>Syncova</b></a></td>
-    <td>AI-assisted project management with PostgreSQL RLS, candidate scoring, and workload balancing.</td>
+    <td>Project management platform with skill-based task assignment, workload balancing, and automated status tracking.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/thevioletto/calreca"><b>Calreca</b></a></td>
